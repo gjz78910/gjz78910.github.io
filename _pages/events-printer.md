@@ -12,6 +12,14 @@ redirect_from:
 
 <div class="events-grid">
   <div class="event-card">
+    <img src="/images/event_images/ase26_presentation.jpg" alt="Presenting SkillMOO at ASE 2026">
+    <div class="event-caption">Presenting <strong>SkillMOO</strong> at <a href="https://conf.researchr.org/home/ase-2026">ASE 2026</a></div>
+  </div>
+  <div class="event-card">
+    <img src="/images/event_images/ase26_session_chair.jpg" alt="Session Chair at ASE 2026">
+    <div class="event-caption"><strong>Session Chair</strong> at <a href="https://conf.researchr.org/home/ase-2026">ASE 2026</a></div>
+  </div>
+  <div class="event-card">
     <img src="/images/event_images/msr26_award.jpg" alt="MSR 2026 Distinguished Challenge Paper Award">
     <div class="event-caption"><strong>Distinguished Challenge Paper Award</strong> at <a href="https://2026.msrconf.org/">MSR 2026</a></div>
   </div>
