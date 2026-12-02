@@ -12,7 +12,7 @@ redirect_from:
 
 <div class="events-grid">
   <div class="event-card">
-    <img src="/images/event_images/ase26_presentation.jpg" alt="Presenting SkillMOO at ASE 2026">
+    <img src="/images/event_images/ase26_presentation.jpg" alt="Presenting SkillMOO at ASE 2026" style="object-position: center bottom;">
     <div class="event-caption">Presenting <strong>SkillMOO</strong> at <a href="https://conf.researchr.org/home/ase-2026">ASE 2026</a></div>
   </div>
   <div class="event-card">
