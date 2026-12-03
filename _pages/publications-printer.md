@@ -31,6 +31,14 @@ You can also find my articles on [Google Scholar]({{author.googlescholar}}).
     <div class="pub-meta"><span class="pub-label">Year</span><span class="pub-value">2027</span></div>
   </article>
 
+  <article class="pub-item" data-type="journal">
+    <div class="pub-head"><span class="pub-badge venue">TMLR'26</span> <span class="pub-badge interest">SE4AI</span></div>
+    <div class="pub-title"><a href="https://openreview.net/forum?id=HCz4ROIhUL">Not All Code Is Equal: A Data-Centric Study of Code Complexity and LLM Reasoning</a></div>
+    <div class="pub-authors"><span class="pub-label">Authors</span><span class="pub-value">L. Twist, S. Yang, H. Yan, <b>J. Gong</b>, D. Wang, H. Yannakoudakis, and J. M. Zhang</span></div>
+    <div class="pub-venue"><span class="pub-label">Venue</span><span class="pub-value">Transactions on Machine Learning Research <a href="https://jmlr.org/tmlr/">(TMLR)</a></span></div>
+    <div class="pub-meta"><span class="pub-label">Year</span><span class="pub-value">2026 | Accepted</span></div>
+  </article>
+
   <article class="pub-item" data-type="conference">
     <div class="pub-head"><span class="pub-badge venue">ASE'26</span> <span class="pub-badge ccf">CCF-A</span> <span class="pub-badge ranking">CORE-A*</span> <span class="pub-badge interest">Trust AI4SE</span></div>
     <div class="pub-title"><a href="https://arxiv.org/abs/2604.09297">SkillMOO: Multi-Objective Optimization of Agent Skills for Software Engineering</a></div>
