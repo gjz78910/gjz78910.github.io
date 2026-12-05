@@ -36,7 +36,7 @@ You can also find my articles on [Google Scholar]({{author.googlescholar}}).
     <div class="pub-title"><a href="https://openreview.net/forum?id=HCz4ROIhUL">Not All Code Is Equal: A Data-Centric Study of Code Complexity and LLM Reasoning</a></div>
     <div class="pub-authors"><span class="pub-label">Authors</span><span class="pub-value">L. Twist, S. Yang, H. Yan, <b>J. Gong</b>, D. Wang, H. Yannakoudakis, and J. M. Zhang</span></div>
     <div class="pub-venue"><span class="pub-label">Venue</span><span class="pub-value">Transactions on Machine Learning Research <a href="https://jmlr.org/tmlr/">(TMLR)</a></span></div>
-    <div class="pub-meta"><span class="pub-label">Year</span><span class="pub-value">2026 | Accepted</span></div>
+    <div class="pub-meta"><span class="pub-label">Year</span><span class="pub-value">2026</span></div>
   </article>
 
   <article class="pub-item" data-type="conference">
