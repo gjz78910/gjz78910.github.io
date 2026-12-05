@@ -19,7 +19,7 @@ redirect_from:
       <div class="teach-org">King's College London</div>
       <div class="teach-tags">
         <span class="teach-chip"><a href="https://www.kcl.ac.uk/abroad/module-options/introduction-to-software-engineering-1">Introduction to Software Engineering</a> <i>4CCS1ISE, Level 4</i></span>
-        <span class="teach-stat"><b>5</b> weeks of lectures &middot; Assessment design and marking</span>
+        <span class="teach-stat"><b>5</b> weeks of lectures &middot; 232 students in 2025/26</span>
       </div>
     </div>
   </div>
