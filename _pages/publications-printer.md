@@ -24,6 +24,14 @@ You can also find my articles on [Google Scholar]({{author.googlescholar}}).
 
 <div class="pub-list view-compact" id="pub-list">
   <article class="pub-item" data-type="conference">
+    <div class="pub-head"><span class="pub-badge venue">ICSE'27</span> <span class="pub-badge ccf">CCF-A</span> <span class="pub-badge ranking">CORE-A*</span> <span class="pub-badge interest">Trust AI4SE</span></div>
+    <div class="pub-title"><a href="https://arxiv.org/abs/2610.34573">Software Engineering for AI-Driven Science</a></div>
+    <div class="pub-authors"><span class="pub-label">Authors</span><span class="pub-value">L. Twist, X. Wu, <b>J. Gong</b>, S. Ouyang, Y. Xiao, B. Donato, Y. Guo, Z. Chen, L. Mariani, H. Yannakoudakis, and J. M. Zhang</span></div>
+    <div class="pub-venue"><span class="pub-label">Venue</span><span class="pub-value">New Ideas and Emerging Results Track, IEEE/ACM International Conference on Software Engineering <a href="https://conf.researchr.org/home/icse-2027">(ICSE 2027 NIER)</a></span></div>
+    <div class="pub-meta"><span class="pub-label">Year</span><span class="pub-value">2027</span></div>
+  </article>
+
+  <article class="pub-item" data-type="conference">
     <div class="pub-head"><span class="pub-badge venue">AAAI'27</span> <span class="pub-badge ccf">CCF-A</span> <span class="pub-badge ranking">CORE-A*</span> <span class="pub-badge interest">Trust AI4SE</span></div>
     <div class="pub-title"><a href="https://arxiv.org/abs/2608.04336">COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation</a></div>
     <div class="pub-authors"><span class="pub-label">Authors</span><span class="pub-value"><b>J. Gong</b>, J. M. Zhang, G. Jahangirova, D. Huang, M. R. Mousavi, and M. Harman</span></div>
